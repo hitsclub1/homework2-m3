@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Формы и Галерея</title>
+    <style>
+        /* Немного стилей для галереи */
+        #gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        .art-piece {
+            border: 1px solid #ddd;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+        }
+        .art-piece img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    ## 📝 Список Пользователей
+    <form id="userForm">
+        <label for="name">Имя:</label>
+        <input type="text" id="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required><br><br>
+
+        <label for="phone">Телефон:</label>
+        <input type="tel" id="phone" required><br><br>
+
+        <button type="submit">Добавить пользователя</button>
+    </form>
+
+    <ul id="usersList"></ul>
+
+    ---
+
+    ## 🖼️ Галерея Картинок
+    <form id="galleryForm">
+        <label for="artFile">Файл картины:</label>
+        <input type="file" id="artFile" accept="image/*" required><br><br>
+
+        <label for="artName">Имя картины:</label>
+        <input type="text" id="artName" required><br><br>
+
+        <label for="artYear">Год создания:</label>
+        <input type="number" id="artYear" min="0" max="2100" required><br><br>
+
+        <button type="submit">Добавить в галерею</button>
+    </form>
+
+    <div id="gallery">
+        </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
